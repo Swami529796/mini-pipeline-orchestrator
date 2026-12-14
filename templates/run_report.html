@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run {{ run.run_id }} - {{ run.pipeline }}</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; color: #222; margin: 24px auto; max-width: 1100px; padding: 0 16px; background: #fff; }
+  h1 { color: #1F4E78; font-size: 22px; margin-bottom: 4px; }
+  h2 { color: #1F4E78; font-size: 17px; margin-top: 28px; border-bottom: 1px solid #d9d9d9; padding-bottom: 4px; }
+  .sub { color: #595959; margin-top: 0; }
+  .tiles { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+  .tile { border: 1px solid #d9d9d9; border-radius: 6px; padding: 10px 14px; min-width: 110px; }
+  .tile b { display: block; font-size: 22px; color: #1F4E78; }
+  .tile span { color: #595959; font-size: 12px; }
+  .status-success { color: #1F4E78; } .status-failed { color: #B05A00; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #eee; vertical-align: top; }
+  th { background: #f3f6fa; color: #1F4E78; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  .b-success { background: #1F4E78; color: #fff; } .b-failed { background: #E08A00; color: #000; }
+  .b-upstream_failed { background: #d9d9d9; color: #595959; } .b-up_to_date { background: #9DB7D5; color: #000; }
+  .b-condition_false { background: #fff; color: #595959; border: 1px solid #bbb; }
+  .gantt { position: relative; margin-top: 8px; }
+  .row { display: flex; align-items: center; height: 26px; }
+  .name { width: 200px; flex: none; font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .track { position: relative; flex: 1; height: 16px; background: #fafafa; border-left: 1px solid #ccc; }
+  .bar { position: absolute; top: 2px; height: 12px; border-radius: 2px; }
+  .bar.success { background: #1F4E78; } .bar.failed { background: #E08A00; }
+  .note { position: absolute; left: 4px; top: 0; font-size: 11px; color: #595959; }
+  .axis { position: relative; margin-left: 200px; height: 18px; font-size: 11px; color: #595959; }
+  .axis span { position: absolute; transform: translateX(-50%); }
+  pre { background: #f6f6f6; padding: 8px; font-size: 12px; white-space: pre-wrap; margin: 4px 0 0; }
+  .legend span { margin-right: 14px; font-size: 12px; color: #595959; }
+  .sw { display: inline-block; width: 12px; height: 10px; margin-right: 4px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<h1>Run {{ run.run_id }}: {{ run.pipeline }}</h1>
+<p class="sub">Started {{ started }} &middot; mode: {{ run.mode }} &middot; up to {{ run.max_parallel }} tasks in parallel</p>
+
+<div class="tiles">
+  <div class="tile"><b class="status-{{ run.status }}">{{ run.status | upper }}</b><span>result</span></div>
+  <div class="tile"><b>{{ "%.1f" | format(run.duration_s or 0) }}s</b><span>wall-clock time</span></div>
+  <div class="tile"><b>{{ counts.ran }}</b><span>tasks ran</span></div>
+  <div class="tile"><b>{{ counts.up_to_date }}</b><span>up to date</span></div>
+  <div class="tile"><b>{{ counts.failed }}</b><span>failed</span></div>
+  <div class="tile"><b>{{ counts.upstream_failed }}</b><span>skipped</span></div>
+</div>
+
+<h2>Timeline</h2>
+<div class="legend">
+  <span><i class="sw" style="background:#1F4E78"></i>attempt succeeded</span>
+  <span><i class="sw" style="background:#E08A00"></i>attempt failed</span>
+</div>
+<div class="gantt">
+  {% for t in tasks %}
+  <div class="row">
+    <div class="name" title="{{ t.task }}">{{ t.task }}</div>
+    <div class="track">
+      {% for b in t.bars %}
+      <div class="bar {{ b.status }}" style="left: {{ '%.2f' | format(b.left) }}%; width: {{ '%.2f' | format(b.width) }}%;" title="{{ b.title }}"></div>
+      {% else %}
+      <div class="note">{{ t.label | lower }}</div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+  <div class="axis">{% for tick in ticks %}<span style="left: {{ tick.left }}%">{{ tick.label }}</span>{% endfor %}</div>
+</div>
+
+<h2>Tasks</h2>
+<table>
+  <tr><th>Task</th><th>Status</th><th>Attempts</th><th>Took</th><th>Why / result</th></tr>
+  {% for t in tasks %}
+  <tr>
+    <td>{{ t.task }}</td>
+    <td><span class="badge b-{{ t.status }}">{{ t.label }}</span></td>
+    <td>{{ t.attempts or "" }}</td>
+    <td>{% if t.duration_s is not none %}{{ "%.2f" | format(t.duration_s) }}s{% endif %}</td>
+    <td>{{ t.reason or "" }}{% if t.message %}<br>{{ t.message }}{% endif %}
+      {% if t.error_tail %}<pre>{{ t.error_tail }}</pre>{% endif %}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h2>Pipeline graph (mermaid)</h2>
+<pre>{{ mermaid }}</pre>
+</body>
+</html>

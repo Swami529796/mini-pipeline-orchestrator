@@ -1,0 +1,321 @@
+customer_id,customer_name,city,region,email
+C0001,Kaveri Retail,Kolkata,East,pooja@kaveri-retail.example.com
+C0002,Aravalli Mart,Chennai,South,diya@aravalli-mart.example.com
+C0003,Sundar Distributors,Lucknow,North,nisha@sundar-distributors.example.com
+C0004,Nilgiri Retail,Delhi,North,kabir@nilgiri-retail.example.com
+C0005,Malabar Enterprises,Ahmedabad,West,kabir@malabar-enterprises.example.com
+C0006,Aravalli Distributors,Pune,West,arjun@aravalli-distributors.example.com
+C0007,Konkan Supplies,Patna,East,nisha@konkan-supplies.example.com
+C0008,Kaveri Agencies,Patna,East,rohan@kaveri-agencies.example.com
+C0009,Deccan Retail,Mumbai,West,nisha@deccan-retail.example.com
+C0010,Saffron Retail,Lucknow,North,meera@saffron-retail.example.com
+C0011,Himalaya Distributors,Jaipur,North,aarav@himalaya-distributors.example.com
+C0012,Nilgiri Retail & Co,Patna,East,rohan@nilgiri-retail-co.example.com
+C0013,Himalaya Supplies,Chennai,South,diya@himalaya-supplies.example.com
+C0014,Konkan Stores,Guwahati,East,aarav@konkan-stores.example.com
+C0015,Kaveri Traders,Pune,West,isha@kaveri-traders.example.com
+C0016,Himalaya Agencies,Delhi,North,diya@himalaya-agencies.example.com
+C0017,Aravalli Mart LLP,Bengaluru,South,nisha@aravalli-mart-llp.example.com
+C0018,Coromandel Agencies,Guwahati,East,ananya@coromandel-agencies.example.com
+C0019,Ganga Supplies,Chennai,South,diya@ganga-supplies.example.com
+C0020,Coromandel Distributors,Surat,West,aarav@coromandel-distributors.example.com
+C0021,Kaveri Enterprises,Bengaluru,South,meera@kaveri-enterprises.example.com
+C0022,Deccan Agencies,Jaipur,North,arjun@deccan-agencies.example.com
+C0023,Indus Stores,Kolkata,East,rohan@indus-stores.example.com
+C0024,Deccan Stores,Mumbai,West,karthik@deccan-stores.example.com
+C0025,Himalaya Traders,Patna,East,arjun@himalaya-traders.example.com
+C0026,Vindhya Supplies,Mumbai,West,meera@vindhya-supplies.example.com
+C0027,Lotus Traders,Bhubaneswar,East,isha@lotus-traders.example.com
+C0028,Konkan Distributors,Bhubaneswar,East,pooja@konkan-distributors.example.com
+C0029,Deccan Traders,Pune,West,isha@deccan-traders.example.com
+C0030,Konkan Distributors & Co,Lucknow,North,rohan@konkan-distributors-co.example.com
+C0031,Coromandel Distributors Pvt Ltd,Lucknow,North,kabir@coromandel-distributors-pvt-ltd.example.com
+C0032,Malabar Distributors,Kolkata,East,diya@malabar-distributors.example.com
+C0033,Himalaya Retail,Lucknow,North,diya@himalaya-retail.example.com
+C0034,Kaveri Retail LLP,Mumbai,West,aarav@kaveri-retail-llp.example.com
+C0035,Indus Agencies,Hyderabad,South,diya@indus-agencies.example.com
+C0036,Nilgiri Supplies,Chennai,South,aarav@nilgiri-supplies.example.com
+C0037,Lotus Supplies,Hyderabad,South,isha@lotus-supplies.example.com
+C0038,Vindhya Enterprises,Guwahati,East,arjun@vindhya-enterprises.example.com
+C0039,Deccan Supplies,Chandigarh,North,arjun@deccan-supplies.example.com
+C0040,Saffron Distributors,Kolkata,East,meera@saffron-distributors.example.com
+C0041,Aravalli Retail,Patna,East,isha@aravalli-retail.example.com
+C0042,Nilgiri Agencies,Pune,West,ananya@nilgiri-agencies.example.com
+C0043,Malabar Traders,Surat,West,nisha@malabar-traders.example.com
+C0044,Coromandel Distributors LLP,Guwahati,East,isha@coromandel-distributors-llp.example.com
+C0045,Narmada Agencies,Chandigarh,North,nisha@narmada-agencies.example.com
+C0046,Vindhya Enterprises LLP,Chandigarh,North,meera@vindhya-enterprises-llp.example.com
+C0047,Coromandel Stores,Surat,West,pooja@coromandel-stores.example.com
+C0048,Lotus Retail,Chandigarh,North,ananya@lotus-retail.example.com
+C0049,Indus Enterprises,Bhubaneswar,East,isha@indus-enterprises.example.com
+C0050,Malabar Mart,Patna,East,arjun@malabar-mart.example.com
+C0051,Lotus Supplies LLP,Pune,West,pooja@lotus-supplies-llp.example.com
+C0052,Himalaya Enterprises,Ahmedabad,West,meera@himalaya-enterprises.example.com
+C0053,Saffron Supplies,Chennai,South,isha@saffron-supplies.example.com
+C0054,Nilgiri Enterprises,Pune,West,nisha@nilgiri-enterprises.example.com
+C0055,Vindhya Stores,Chandigarh,North,karthik@vindhya-stores.example.com
+C0056,Nilgiri Distributors,Delhi,North,nisha@nilgiri-distributors.example.com
+C0057,Deccan Stores & Co,Bhubaneswar,East,vikram@deccan-stores-co.example.com
+C0058,Nilgiri Agencies LLP,Lucknow,North,pooja@nilgiri-agencies-llp.example.com
+C0059,Konkan Mart,Bhubaneswar,East,kabir@konkan-mart.example.com
+C0060,Lotus Retail LLP,Kolkata,East,nisha@lotus-retail-llp.example.com
+C0061,Ganga Supplies & Co,Surat,West,pooja@ganga-supplies-co.example.com
+C0062,Sundar Stores,Lucknow,North,rohan@sundar-stores.example.com
+C0063,Indus Traders,Guwahati,East,kabir@indus-traders.example.com
+C0064,Saffron Traders,Guwahati,East,kabir@saffron-traders.example.com
+C0065,Nilgiri Enterprises Pvt Ltd,Jaipur,North,pooja@nilgiri-enterprises-pvt-ltd.example.com
+C0066,Kaveri Agencies Pvt Ltd,Hyderabad,South,arjun@kaveri-agencies-pvt-ltd.example.com
+C0067,Lotus Agencies,Lucknow,North,pooja@lotus-agencies.example.com
+C0068,Konkan Enterprises,Lucknow,North,nisha@konkan-enterprises.example.com
+C0069,Konkan Mart Pvt Ltd,Kolkata,East,pooja@konkan-mart-pvt-ltd.example.com
+C0070,Narmada Supplies,Delhi,North,rohan@narmada-supplies.example.com
+C0071,Deccan Distributors,Hyderabad,South,karthik@deccan-distributors.example.com
+C0072,Indus Distributors,Lucknow,North,isha@indus-distributors.example.com
+C0073,Himalaya Stores,Kochi,South,isha@himalaya-stores.example.com
+C0074,Lotus Enterprises,Surat,West,meera@lotus-enterprises.example.com
+C0075,Coromandel Agencies Pvt Ltd,Surat,West,vikram@coromandel-agencies-pvt-ltd.example.com
+C0076,Deccan Retail & Co,Pune,West,vikram@deccan-retail-co.example.com
+C0077,Narmada Mart,Surat,West,nisha@narmada-mart.example.com
+C0078,Ganga Distributors,Patna,East,arjun@ganga-distributors.example.com
+C0079,Konkan Agencies,Hyderabad,South,arjun@konkan-agencies.example.com
+C0080,Deccan Distributors Pvt Ltd,Hyderabad,South,arjun@deccan-distributors-pvt-ltd.example.com
+C0081,Vindhya Retail,Bengaluru,South,rohan@vindhya-retail.example.com
+C0082,Konkan Enterprises & Co,Surat,West,aarav@konkan-enterprises-co.example.com
+C0083,Himalaya Traders & Co,Delhi,North,nisha@himalaya-traders-co.example.com
+C0084,Coromandel Stores Pvt Ltd,Bengaluru,South,pooja@coromandel-stores-pvt-ltd.example.com
+C0085,Sundar Mart,Guwahati,East,vikram@sundar-mart.example.com
+C0086,Kaveri Traders & Co,Pune,West,isha@kaveri-traders-co.example.com
+C0087,Aravalli Stores,Mumbai,West,kabir@aravalli-stores.example.com
+C0088,Sundar Stores LLP,Delhi,North,vikram@sundar-stores-llp.example.com
+C0089,Saffron Stores,Patna,East,aarav@saffron-stores.example.com
+C0090,Lotus Traders Pvt Ltd,Surat,West,arjun@lotus-traders-pvt-ltd.example.com
+C0091,Lotus Traders & Co,Guwahati,East,aarav@lotus-traders-co.example.com
+C0092,Konkan Retail,Pune,West,kabir@konkan-retail.example.com
+C0093,Ganga Agencies,Ahmedabad,West,karthik@ganga-agencies.example.com
+C0094,Malabar Retail,Jaipur,North,karthik@malabar-retail.example.com
+C0095,Sundar Traders,Patna,East,isha@sundar-traders.example.com
+C0096,Himalaya Supplies LLP,Chandigarh,North,aarav@himalaya-supplies-llp.example.com
+C0097,Kaveri Enterprises & Co,Bhubaneswar,East,arjun@kaveri-enterprises-co.example.com
+C0098,Lotus Distributors,Jaipur,North,vikram@lotus-distributors.example.com
+C0099,Konkan Mart & Co,Chandigarh,North,pooja@konkan-mart-co.example.com
+C0100,Saffron Agencies,Bengaluru,South,nisha@saffron-agencies.example.com
+C0101,Sundar Mart LLP,Chennai,South,kabir@sundar-mart-llp.example.com
+C0102,Konkan Supplies & Co,Surat,West,ananya@konkan-supplies-co.example.com
+C0103,Nilgiri Mart,Kochi,South,nisha@nilgiri-mart.example.com
+C0104,Nilgiri Supplies Pvt Ltd,Jaipur,North,aarav@nilgiri-supplies-pvt-ltd.example.com
+C0105,Coromandel Traders,Guwahati,East,karthik@coromandel-traders.example.com
+C0106,Aravalli Stores & Co,Bengaluru,South,kabir@aravalli-stores-co.example.com
+C0107,Deccan Stores Pvt Ltd,Kolkata,East,ananya@deccan-stores-pvt-ltd.example.com
+C0108,Sundar Enterprises,Chandigarh,North,vikram@sundar-enterprises.example.com
+C0109,Aravalli Agencies,Lucknow,North,diya@aravalli-agencies.example.com
+C0110,Kaveri Distributors,Hyderabad,South,arjun@kaveri-distributors.example.com
+C0111,Ganga Stores,Chandigarh,North,diya@ganga-stores.example.com
+C0112,Deccan Retail LLP,Jaipur,North,karthik@deccan-retail-llp.example.com
+C0113,Konkan Stores Pvt Ltd,Chandigarh,North,diya@konkan-stores-pvt-ltd.example.com
+C0114,Narmada Agencies & Co,Mumbai,West,rohan@narmada-agencies-co.example.com
+C0115,Sundar Agencies,Jaipur,North,karthik@sundar-agencies.example.com
+C0116,Konkan Enterprises Pvt Ltd,Mumbai,West,pooja@konkan-enterprises-pvt-ltd.example.com
+C0117,Saffron Traders Pvt Ltd,Surat,West,kabir@saffron-traders-pvt-ltd.example.com
+C0118,Himalaya Supplies Pvt Ltd,Jaipur,North,meera@himalaya-supplies-pvt-ltd.example.com
+C0119,Ganga Retail,Kochi,South,isha@ganga-retail.example.com
+C0120,Coromandel Enterprises,Surat,West,isha@coromandel-enterprises.example.com
+C0121,Himalaya Traders Pvt Ltd,Bengaluru,South,vikram@himalaya-traders-pvt-ltd.example.com
+C0122,Himalaya Supplies & Co,Pune,West,ananya@himalaya-supplies-co.example.com
+C0123,Vindhya Supplies Pvt Ltd,Patna,East,isha@vindhya-supplies-pvt-ltd.example.com
+C0124,Kaveri Agencies & Co,Chandigarh,North,diya@kaveri-agencies-co.example.com
+C0125,Coromandel Supplies,Bengaluru,South,rohan@coromandel-supplies.example.com
+C0126,Nilgiri Distributors Pvt Ltd,Chandigarh,North,karthik@nilgiri-distributors-pvt-ltd.example.com
+C0127,Narmada Mart LLP,Bhubaneswar,East,kabir@narmada-mart-llp.example.com
+C0128,Lotus Supplies & Co,Jaipur,North,karthik@lotus-supplies-co.example.com
+C0129,Lotus Traders LLP,Kolkata,East,rohan@lotus-traders-llp.example.com
+C0130,Deccan Distributors LLP,Patna,East,kabir@deccan-distributors-llp.example.com
+C0131,Deccan Traders & Co,Guwahati,East,aarav@deccan-traders-co.example.com
+C0132,Malabar Stores,Guwahati,East,arjun@malabar-stores.example.com
+C0133,Indus Distributors & Co,Kolkata,East,pooja@indus-distributors-co.example.com
+C0134,Himalaya Agencies LLP,Hyderabad,South,vikram@himalaya-agencies-llp.example.com
+C0135,Saffron Distributors LLP,Guwahati,East,diya@saffron-distributors-llp.example.com
+C0136,Kaveri Enterprises LLP,Delhi,North,karthik@kaveri-enterprises-llp.example.com
+C0137,Konkan Retail & Co,Delhi,North,isha@konkan-retail-co.example.com
+C0138,Konkan Mart LLP,Jaipur,North,kabir@konkan-mart-llp.example.com
+C0139,Deccan Supplies Pvt Ltd,Surat,West,ananya@deccan-supplies-pvt-ltd.example.com
+C0140,Aravalli Agencies & Co,Delhi,North,kabir@aravalli-agencies-co.example.com
+C0141,Coromandel Mart,Kolkata,East,arjun@coromandel-mart.example.com
+C0142,Malabar Distributors LLP,Delhi,North,kabir@malabar-distributors-llp.example.com
+C0143,Malabar Distributors & Co,Hyderabad,South,vikram@malabar-distributors-co.example.com
+C0144,Ganga Traders,Delhi,North,vikram@ganga-traders.example.com
+C0145,Coromandel Traders LLP,Chandigarh,North,karthik@coromandel-traders-llp.example.com
+C0146,Vindhya Traders,Mumbai,West,pooja@vindhya-traders.example.com
+C0147,Coromandel Distributors & Co,Chandigarh,North,arjun@coromandel-distributors-co.example.com
+C0148,Narmada Traders,Jaipur,North,karthik@narmada-traders.example.com
+C0149,Indus Enterprises Pvt Ltd,Chennai,South,vikram@indus-enterprises-pvt-ltd.example.com
+C0150,Aravalli Traders,Pune,West,meera@aravalli-traders.example.com
+C0151,Indus Distributors LLP,Hyderabad,South,isha@indus-distributors-llp.example.com
+C0152,Malabar Agencies,Bhubaneswar,East,arjun@malabar-agencies.example.com
+C0153,Deccan Supplies & Co,Bhubaneswar,East,arjun@deccan-supplies-co.example.com
+C0154,Lotus Retail & Co,Kolkata,East,meera@lotus-retail-co.example.com
+C0155,Aravalli Enterprises,Kolkata,East,nisha@aravalli-enterprises.example.com
+C0156,Nilgiri Enterprises LLP,Kochi,South,ananya@nilgiri-enterprises-llp.example.com
+C0157,Himalaya Traders LLP,Bhubaneswar,East,rohan@himalaya-traders-llp.example.com
+C0158,Indus Agencies Pvt Ltd,Bengaluru,South,rohan@indus-agencies-pvt-ltd.example.com
+C0159,Saffron Distributors & Co,Ahmedabad,West,aarav@saffron-distributors-co.example.com
+C0160,Malabar Traders Pvt Ltd,Delhi,North,aarav@malabar-traders-pvt-ltd.example.com
+C0161,Narmada Retail,Mumbai,West,kabir@narmada-retail.example.com
+C0162,Vindhya Traders & Co,Chandigarh,North,pooja@vindhya-traders-co.example.com
+C0163,Narmada Stores,Surat,West,nisha@narmada-stores.example.com
+C0164,Indus Stores Pvt Ltd,Guwahati,East,pooja@indus-stores-pvt-ltd.example.com
+C0165,Narmada Stores Pvt Ltd,Lucknow,North,kabir@narmada-stores-pvt-ltd.example.com
+C0166,Vindhya Agencies,Surat,West,ananya@vindhya-agencies.example.com
+C0167,Sundar Enterprises LLP,Patna,East,kabir@sundar-enterprises-llp.example.com
+C0168,Nilgiri Enterprises & Co,Guwahati,East,aarav@nilgiri-enterprises-co.example.com
+C0169,Lotus Agencies & Co,Chennai,South,diya@lotus-agencies-co.example.com
+C0170,Lotus Stores,Kochi,South,karthik@lotus-stores.example.com
+C0171,Malabar Supplies,Chandigarh,North,diya@malabar-supplies.example.com
+C0172,Ganga Traders & Co,Kolkata,East,ananya@ganga-traders-co.example.com
+C0173,Malabar Stores LLP,Patna,East,nisha@malabar-stores-llp.example.com
+C0174,Sundar Distributors LLP,Kochi,South,karthik@sundar-distributors-llp.example.com
+C0175,Konkan Agencies LLP,Pune,West,vikram@konkan-agencies-llp.example.com
+C0176,Coromandel Enterprises & Co,Chandigarh,North,vikram@coromandel-enterprises-co.example.com
+C0177,Malabar Distributors Pvt Ltd,Chennai,South,meera@malabar-distributors-pvt-ltd.example.com
+C0178,Malabar Supplies & Co,Chennai,South,meera@malabar-supplies-co.example.com
+C0179,Saffron Supplies LLP,Ahmedabad,West,pooja@saffron-supplies-llp.example.com
+C0180,Saffron Stores Pvt Ltd,Guwahati,East,aarav@saffron-stores-pvt-ltd.example.com
+C0181,Coromandel Mart & Co,Mumbai,West,meera@coromandel-mart-co.example.com
+C0182,Narmada Traders & Co,Delhi,North,isha@narmada-traders-co.example.com
+C0183,Vindhya Distributors,Patna,East,nisha@vindhya-distributors.example.com
+C0184,Coromandel Stores & Co,Chennai,South,aarav@coromandel-stores-co.example.com
+C0185,Lotus Stores LLP,Ahmedabad,West,nisha@lotus-stores-llp.example.com
+C0186,Indus Mart,Kochi,South,arjun@indus-mart.example.com
+C0187,Narmada Agencies Pvt Ltd,Chennai,South,isha@narmada-agencies-pvt-ltd.example.com
+C0188,Himalaya Stores & Co,Chandigarh,North,karthik@himalaya-stores-co.example.com
+C0189,Vindhya Distributors & Co,Kochi,South,aarav@vindhya-distributors-co.example.com
+C0190,Malabar Retail Pvt Ltd,Patna,East,diya@malabar-retail-pvt-ltd.example.com
+C0191,Nilgiri Distributors & Co,Pune,West,nisha@nilgiri-distributors-co.example.com
+C0192,Sundar Agencies & Co,Chennai,South,karthik@sundar-agencies-co.example.com
+C0193,Aravalli Traders LLP,Chennai,South,kabir@aravalli-traders-llp.example.com
+C0194,Nilgiri Supplies & Co,Patna,East,diya@nilgiri-supplies-co.example.com
+C0195,Malabar Mart LLP,Chandigarh,North,karthik@malabar-mart-llp.example.com
+C0196,Sundar Stores & Co,Kochi,South,aarav@sundar-stores-co.example.com
+C0197,Konkan Retail LLP,Bengaluru,South,nisha@konkan-retail-llp.example.com
+C0198,Vindhya Agencies LLP,Kochi,South,pooja@vindhya-agencies-llp.example.com
+C0199,Malabar Traders LLP,Chennai,South,nisha@malabar-traders-llp.example.com
+C0200,Sundar Traders LLP,Surat,West,karthik@sundar-traders-llp.example.com
+C0201,Malabar Retail LLP,Hyderabad,South,vikram@malabar-retail-llp.example.com
+C0202,Malabar Stores & Co,Lucknow,North,nisha@malabar-stores-co.example.com
+C0203,Ganga Stores LLP,Chandigarh,North,vikram@ganga-stores-llp.example.com
+C0204,Lotus Stores & Co,Bengaluru,South,aarav@lotus-stores-co.example.com
+C0205,Coromandel Supplies LLP,Chennai,South,vikram@coromandel-supplies-llp.example.com
+C0206,Kaveri Traders LLP,Hyderabad,South,rohan@kaveri-traders-llp.example.com
+C0207,Himalaya Retail LLP,Bengaluru,South,nisha@himalaya-retail-llp.example.com
+C0208,Aravalli Enterprises & Co,Hyderabad,South,aarav@aravalli-enterprises-co.example.com
+C0209,Malabar Supplies LLP,Bengaluru,South,karthik@malabar-supplies-llp.example.com
+C0210,Saffron Supplies & Co,Hyderabad,South,pooja@saffron-supplies-co.example.com
+C0211,Sundar Stores Pvt Ltd,Jaipur,North,karthik@sundar-stores-pvt-ltd.example.com
+C0212,Lotus Supplies Pvt Ltd,Bengaluru,South,isha@lotus-supplies-pvt-ltd.example.com
+C0213,Saffron Enterprises,Guwahati,East,meera@saffron-enterprises.example.com
+C0214,Indus Mart & Co,Ahmedabad,West,rohan@indus-mart-co.example.com
+C0215,Sundar Supplies,Bengaluru,South,kabir@sundar-supplies.example.com
+C0216,Aravalli Traders & Co,Delhi,North,vikram@aravalli-traders-co.example.com
+C0217,Aravalli Enterprises Pvt Ltd,Pune,West,diya@aravalli-enterprises-pvt-ltd.example.com
+C0218,Sundar Supplies & Co,Bengaluru,South,aarav@sundar-supplies-co.example.com
+C0219,Saffron Mart,Chennai,South,pooja@saffron-mart.example.com
+C0220,Ganga Mart,Bhubaneswar,East,ananya@ganga-mart.example.com
+C0221,Aravalli Mart Pvt Ltd,Chennai,South,meera@aravalli-mart-pvt-ltd.example.com
+C0222,Saffron Retail LLP,Jaipur,North,isha@saffron-retail-llp.example.com
+C0223,Sundar Retail,Patna,East,karthik@sundar-retail.example.com
+C0224,Nilgiri Retail Pvt Ltd,Bengaluru,South,karthik@nilgiri-retail-pvt-ltd.example.com
+C0225,Lotus Enterprises LLP,Chandigarh,North,aarav@lotus-enterprises-llp.example.com
+C0226,Malabar Enterprises & Co,Bhubaneswar,East,diya@malabar-enterprises-co.example.com
+C0227,Kaveri Retail & Co,Guwahati,East,vikram@kaveri-retail-co.example.com
+C0228,Narmada Stores LLP,Lucknow,North,diya@narmada-stores-llp.example.com
+C0229,Malabar Agencies LLP,Guwahati,East,rohan@malabar-agencies-llp.example.com
+C0230,Indus Enterprises LLP,Surat,West,arjun@indus-enterprises-llp.example.com
+C0231,Aravalli Retail & Co,Pune,West,aarav@aravalli-retail-co.example.com
+C0232,Aravalli Traders Pvt Ltd,Delhi,North,vikram@aravalli-traders-pvt-ltd.example.com
+C0233,Coromandel Supplies & Co,Bhubaneswar,East,rohan@coromandel-supplies-co.example.com
+C0234,Saffron Agencies Pvt Ltd,Ahmedabad,West,pooja@saffron-agencies-pvt-ltd.example.com
+C0235,Vindhya Retail LLP,Jaipur,North,aarav@vindhya-retail-llp.example.com
+C0236,Lotus Stores Pvt Ltd,Chandigarh,North,isha@lotus-stores-pvt-ltd.example.com
+C0237,Coromandel Enterprises Pvt Ltd,Lucknow,North,rohan@coromandel-enterprises-pvt-ltd.example.com
+C0238,Malabar Enterprises Pvt Ltd,Patna,East,vikram@malabar-enterprises-pvt-ltd.example.com
+C0239,Konkan Traders,Pune,West,pooja@konkan-traders.example.com
+C0240,Lotus Mart,Bhubaneswar,East,vikram@lotus-mart.example.com
+C0241,Saffron Stores & Co,Pune,West,rohan@saffron-stores-co.example.com
+C0242,Narmada Traders Pvt Ltd,Bhubaneswar,East,kabir@narmada-traders-pvt-ltd.example.com
+C0243,Saffron Traders & Co,Chandigarh,North,meera@saffron-traders-co.example.com
+C0244,Kaveri Stores,Bhubaneswar,East,arjun@kaveri-stores.example.com
+C0245,Ganga Distributors & Co,Surat,West,meera@ganga-distributors-co.example.com
+C0246,Ganga Agencies LLP,Jaipur,North,diya@ganga-agencies-llp.example.com
+C0247,Malabar Retail & Co,Patna,East,isha@malabar-retail-co.example.com
+C0248,Narmada Supplies LLP,Mumbai,West,pooja@narmada-supplies-llp.example.com
+C0249,Coromandel Mart LLP,Guwahati,East,kabir@coromandel-mart-llp.example.com
+C0250,Himalaya Mart,Bhubaneswar,East,karthik@himalaya-mart.example.com
+C0251,Vindhya Agencies Pvt Ltd,Surat,West,pooja@vindhya-agencies-pvt-ltd.example.com
+C0252,Deccan Traders Pvt Ltd,Bengaluru,South,aarav@deccan-traders-pvt-ltd.example.com
+C0253,Konkan Traders Pvt Ltd,Jaipur,North,meera@konkan-traders-pvt-ltd.example.com
+C0254,Malabar Agencies & Co,Jaipur,North,aarav@malabar-agencies-co.example.com
+C0255,Vindhya Enterprises Pvt Ltd,Patna,East,karthik@vindhya-enterprises-pvt-ltd.example.com
+C0256,Ganga Distributors LLP,Jaipur,North,arjun@ganga-distributors-llp.example.com
+C0257,Coromandel Agencies LLP,Patna,East,rohan@coromandel-agencies-llp.example.com
+C0258,Narmada Supplies & Co,Bhubaneswar,East,vikram@narmada-supplies-co.example.com
+C0259,Aravalli Stores Pvt Ltd,Surat,West,aarav@aravalli-stores-pvt-ltd.example.com
+C0260,Malabar Mart Pvt Ltd,Lucknow,North,ananya@malabar-mart-pvt-ltd.example.com
+C0261,Ganga Mart Pvt Ltd,Chennai,South,arjun@ganga-mart-pvt-ltd.example.com
+C0262,Coromandel Traders & Co,Kochi,South,aarav@coromandel-traders-co.example.com
+C0263,Indus Retail,Patna,East,diya@indus-retail.example.com
+C0264,Konkan Distributors LLP,Lucknow,North,isha@konkan-distributors-llp.example.com
+C0265,Indus Agencies LLP,Patna,East,kabir@indus-agencies-llp.example.com
+C0266,Narmada Stores & Co,Kolkata,East,diya@narmada-stores-co.example.com
+C0267,Ganga Stores Pvt Ltd,Guwahati,East,arjun@ganga-stores-pvt-ltd.example.com
+C0268,Vindhya Stores LLP,Kochi,South,nisha@vindhya-stores-llp.example.com
+C0269,Vindhya Mart,Lucknow,North,isha@vindhya-mart.example.com
+C0270,Himalaya Enterprises LLP,Surat,West,aarav@himalaya-enterprises-llp.example.com
+C0271,Aravalli Distributors Pvt Ltd,Mumbai,West,ananya@aravalli-distributors-pvt-ltd.example.com
+C0272,Lotus Distributors LLP,Bhubaneswar,East,arjun@lotus-distributors-llp.example.com
+C0273,Indus Supplies,Chandigarh,North,ananya@indus-supplies.example.com
+C0274,Nilgiri Stores,Patna,East,diya@nilgiri-stores.example.com
+C0275,Sundar Supplies LLP,Chennai,South,kabir@sundar-supplies-llp.example.com
+C0276,Vindhya Mart & Co,Bhubaneswar,East,diya@vindhya-mart-co.example.com
+C0277,Vindhya Distributors LLP,Mumbai,West,rohan@vindhya-distributors-llp.example.com
+C0278,Ganga Retail LLP,Surat,West,nisha@ganga-retail-llp.example.com
+C0279,Indus Supplies LLP,Hyderabad,South,meera@indus-supplies-llp.example.com
+C0280,Ganga Agencies & Co,Bengaluru,South,karthik@ganga-agencies-co.example.com
+C0281,Lotus Agencies LLP,Lucknow,North,kabir@lotus-agencies-llp.example.com
+C0282,Konkan Stores LLP,Pune,West,meera@konkan-stores-llp.example.com
+C0283,Sundar Supplies Pvt Ltd,Bengaluru,South,diya@sundar-supplies-pvt-ltd.example.com
+C0284,Nilgiri Stores & Co,Kochi,South,ananya@nilgiri-stores-co.example.com
+C0285,Indus Traders Pvt Ltd,Chennai,South,karthik@indus-traders-pvt-ltd.example.com
+C0286,Narmada Mart Pvt Ltd,Delhi,North,nisha@narmada-mart-pvt-ltd.example.com
+C0287,Malabar Stores Pvt Ltd,Ahmedabad,West,nisha@malabar-stores-pvt-ltd.example.com
+C0288,Ganga Stores & Co,Chandigarh,North,pooja@ganga-stores-co.example.com
+C0289,Aravalli Mart & Co,Kochi,South,diya@aravalli-mart-co.example.com
+C0290,Vindhya Mart Pvt Ltd,Kolkata,East,aarav@vindhya-mart-pvt-ltd.example.com
+C0291,Deccan Supplies LLP,Delhi,North,meera@deccan-supplies-llp.example.com
+C0292,Narmada Retail LLP,Chennai,South,karthik@narmada-retail-llp.example.com
+C0293,Ganga Traders Pvt Ltd,Mumbai,West,kabir@ganga-traders-pvt-ltd.example.com
+C0294,Kaveri Mart,Mumbai,West,diya@kaveri-mart.example.com
+C0295,Malabar Enterprises LLP,Surat,West,pooja@malabar-enterprises-llp.example.com
+C0296,Lotus Distributors & Co,Lucknow,North,arjun@lotus-distributors-co.example.com
+C0297,Saffron Traders LLP,Delhi,North,diya@saffron-traders-llp.example.com
+C0298,Ganga Supplies Pvt Ltd,Delhi,North,kabir@ganga-supplies-pvt-ltd.example.com
+C0299,Nilgiri Distributors LLP,Chandigarh,North,arjun@nilgiri-distributors-llp.example.com
+C0300,Himalaya Enterprises Pvt Ltd,Bengaluru,South,aarav@himalaya-enterprises-pvt-ltd.example.com
+C0301,Aravalli Distributors & Co,Surat,West,nisha@aravalli-distributors-co.example.com
+C0302,Saffron Mart & Co,Chandigarh,North,karthik@saffron-mart-co.example.com
+C0303,Narmada Mart & Co,Ahmedabad,West,isha@narmada-mart-co.example.com
+C0304,Vindhya Retail & Co,Ahmedabad,West,rohan@vindhya-retail-co.example.com
+C0305,Konkan Retail Pvt Ltd,Bengaluru,South,diya@konkan-retail-pvt-ltd.example.com
+C0306,Kaveri Retail Pvt Ltd,Bhubaneswar,East,aarav@kaveri-retail-pvt-ltd.example.com
+C0307,Deccan Mart,Delhi,North,kabir@deccan-mart.example.com
+C0308,Narmada Enterprises,Lucknow,North,diya@narmada-enterprises.example.com
+C0309,Saffron Distributors Pvt Ltd,Bengaluru,South,rohan@saffron-distributors-pvt-ltd.example.com
+C0310,Narmada Traders LLP,Bengaluru,South,rohan@narmada-traders-llp.example.com
+C0311,Deccan Mart LLP,Mumbai,West,kabir@deccan-mart-llp.example.com
+C0312,Kaveri Stores LLP,Surat,West,karthik@kaveri-stores-llp.example.com
+C0313,Vindhya Supplies & Co,Patna,East,meera@vindhya-supplies-co.example.com
+C0314,Aravalli Retail Pvt Ltd,Mumbai,West,rohan@aravalli-retail-pvt-ltd.example.com
+C0315,Saffron Supplies Pvt Ltd,Chandigarh,North,meera@saffron-supplies-pvt-ltd.example.com
+C0316,Kaveri Stores & Co,Hyderabad,South,pooja@kaveri-stores-co.example.com
+C0317,Sundar Mart & Co,Mumbai,West,nisha@sundar-mart-co.example.com
+C0318,Deccan Stores LLP,Kolkata,East,pooja@deccan-stores-llp.example.com
+C0319,Sundar Mart Pvt Ltd,Bengaluru,South,isha@sundar-mart-pvt-ltd.example.com
+C0320,Saffron Mart LLP,Jaipur,North,aarav@saffron-mart-llp.example.com

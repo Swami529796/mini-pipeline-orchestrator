@@ -1,0 +1,6 @@
+pyyaml>=6.0
+jinja2>=3.1
+matplotlib>=3.8   # only for the Gantt chart (chart command)
+pandas>=2.0       # only for the example pipeline's steps
+openpyxl>=3.1     # only for the example pipeline's Excel report
+pytest>=8.0       # only needed to run the tests

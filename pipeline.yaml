@@ -1,0 +1,103 @@
+# Example pipeline: the daily sales reporting chain.
+# Paths are relative to this file. Run it with:  python orchestrator.py
+pipeline: daily-sales
+description: Extract order and master files, validate, transform, load to SQLite, build the reports, e-mail them.
+max_parallel: 4
+history_db: output/history.db
+report_dir: output/runs
+
+defaults:
+  retries: 0
+  timeout: 120          # seconds
+
+tasks:
+  - name: extract_orders
+    description: Combine the monthly order extracts
+    call: example_steps:extract_orders
+    inputs: {orders: data/raw/orders_*.csv}
+    outputs: {orders: output/staging/orders_raw.csv}
+
+  - name: extract_customers
+    call: example_steps:extract_table
+    params: {required_columns: [customer_id, customer_name, city, region, email]}
+    inputs: {source: data/raw/customers.csv}
+    outputs: {table: output/staging/customers.csv}
+
+  - name: extract_products
+    call: example_steps:extract_table
+    params: {required_columns: [product_code, product_name, category, list_price_rs]}
+    inputs: {source: data/raw/products.csv}
+    outputs: {table: output/staging/products.csv}
+
+  - name: fetch_targets
+    description: Targets live on a flaky shared drive; attempts 1 and 2 fail (seeded), attempt 3 succeeds
+    call: example_steps:fetch_targets
+    params: {seed: 21, failure_rate: 0.5, latency_s: 0.4}
+    inputs: {targets: data/raw/sales_targets.csv}
+    outputs: {targets: output/staging/targets.csv}
+    retries: 3
+    retry_delay: 0.5
+    backoff: 2
+
+  - name: archive_raw
+    description: Keep a zip of the raw files exactly as received (a shell command)
+    shell: "{python} -m zipfile -c output/archive/raw_inputs.zip data/raw"
+    inputs: [data/raw/*.csv]
+    outputs: [output/archive/raw_inputs.zip]
+
+  - name: validate_orders
+    call: example_steps:validate_orders
+    depends_on: [extract_orders, extract_customers, extract_products]
+    inputs:
+      orders: output/staging/orders_raw.csv
+      customers: output/staging/customers.csv
+      products: output/staging/products.csv
+    outputs:
+      valid: output/staging/orders_valid.csv
+      rejected: output/staging/orders_rejected.csv
+
+  - name: transform
+    call: example_steps:transform
+    depends_on: [validate_orders]
+    inputs:
+      orders: output/staging/orders_valid.csv
+      products: output/staging/products.csv
+      customers: output/staging/customers.csv
+    outputs: {fact: output/staging/sales_fact.csv}
+
+  - name: load_warehouse
+    call: example_steps:load_warehouse
+    depends_on: [transform]
+    inputs:
+      fact: output/staging/sales_fact.csv
+      customers: output/staging/customers.csv
+      products: output/staging/products.csv
+    outputs: {db: output/warehouse.db}
+
+  - name: build_summary_excel
+    call: example_steps:build_summary_excel
+    depends_on: [load_warehouse, fetch_targets]
+    inputs:
+      db: output/warehouse.db
+      targets: output/staging/targets.csv
+      rejected: output/staging/orders_rejected.csv
+    outputs: {excel: output/reports/sales_summary.xlsx}
+
+  - name: build_top_customers
+    call: example_steps:build_top_customers
+    params: {top_n: 20}
+    depends_on: [load_warehouse]
+    inputs: {db: output/warehouse.db}
+    outputs: {csv: output/reports/top_customers.csv}
+
+  - name: email_report
+    description: Only on working days
+    call: example_steps:email_report
+    params: {to: finance-team@example.com, subject: Daily sales summary}
+    depends_on: [build_summary_excel, build_top_customers]
+    inputs:
+      excel: output/reports/sales_summary.xlsx
+      top_customers: output/reports/top_customers.csv
+    outputs: {eml: output/outbox/daily_sales_summary.eml}
+    run_if:
+      weekdays: [Mon, Tue, Wed, Thu, Fri]
