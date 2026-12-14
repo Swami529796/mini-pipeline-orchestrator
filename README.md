@@ -170,9 +170,9 @@ To continue after fixing the cause: python orchestrator.py run --resume
 
 extract_orders error (last lines):
     Traceback (most recent call last):
-      File "D:\Swami's Github\mini-pipeline-orchestrator\example_steps.py", line 46, in extract_orders
+      File "C:\projects\mini-pipeline-orchestrator\example_steps.py", line 46, in extract_orders
         _require(frame, required_columns, path.name)
-      File "D:\Swami's Github\mini-pipeline-orchestrator\example_steps.py", line 35, in _require
+      File "C:\projects\mini-pipeline-orchestrator\example_steps.py", line 35, in _require
         raise ValueError(f"{source} is missing required column(s): {', '.join(missing)} "
     ValueError: orders_2026_10.csv is missing required column(s): qty (found: order_id, order_date, customer_id, product_code, quantity, unit_price_rs)
 ```
